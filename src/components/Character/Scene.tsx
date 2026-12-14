@@ -74,6 +74,9 @@ const Scene = () => {
             handleResize(renderer, camera, canvasDiv, character)
           );
         }
+      }).catch((error) => {
+        console.error("Unable to load the 3D model", error);
+        progress.clear();
       });
 
       let mouse = { x: 0, y: 0 },
@@ -107,8 +110,9 @@ const Scene = () => {
         landingDiv.addEventListener("touchstart", onTouchStart);
         landingDiv.addEventListener("touchend", onTouchEnd);
       }
+      let animationFrame = 0;
       const animate = () => {
-        requestAnimationFrame(animate);
+        animationFrame = requestAnimationFrame(animate);
         if (headBone) {
           handleHeadRotation(
             headBone,
@@ -129,6 +133,7 @@ const Scene = () => {
       animate();
       return () => {
         clearTimeout(debounce);
+        cancelAnimationFrame(animationFrame);
         scene.clear();
         renderer.dispose();
         window.removeEventListener("resize", () =>

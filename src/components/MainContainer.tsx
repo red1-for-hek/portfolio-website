@@ -1,4 +1,5 @@
 import { PropsWithChildren, useEffect, useState } from "react";
+import CharacterBoundary from "./CharacterBoundary";
 import About from "./About";
 import Career from "./Career";
 import Contact from "./Contact";
@@ -64,7 +65,9 @@ const MainContainer = ({ children }: PropsWithChildren) => {
       <Cursor />
       <Navbar />
       <SocialIcons />
-      {isDesktopView && !isMobile && shouldRenderCharacter && children}
+      {isDesktopView && !isMobile && shouldRenderCharacter && (
+        <CharacterBoundary>{children}</CharacterBoundary>
+      )}
       <div className="container-main">
         <Landing />
         <About />
