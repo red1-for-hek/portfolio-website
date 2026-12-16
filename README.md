@@ -4,9 +4,9 @@
 
 A modern, high-performance **3D developer portfolio website** built with **React**, **TypeScript**, **Three.js**, **GSAP**, and **WebGL**.
 
-If you’re a developer looking for a **portfolio template** that feels premium, interactive, and memorable—this repo is for you.
+If you're a developer looking for a **portfolio template** that feels premium, interactive, and memorable—this repo is for you.
 
-> Live preview: [Click Here](https://red1-for-hek.vercel.app/)
+> Live preview: **[redoyanul.me](https://www.redoyanul.me)** · mirror: [red1-for-hek.vercel.app](https://red1-for-hek.vercel.app/)
 
 ---
 
@@ -61,7 +61,7 @@ npm run build
 
 ## 🧩 Customize (Quick Guide)
 
-Typical things you’ll want to update:
+Typical things you'll want to update:
 
 - **Your name + hero section text**
 - **Projects list**
@@ -83,6 +83,8 @@ If you found this useful:
 ## 🤝 Connect
 
 - LinkedIn: https://www.linkedin.com/in/red1-for-hek/
+- Found a bug? [Open an issue](https://github.com/red1-for-hek/portfolio-website/issues) — reports from real phones/tablets are especially valuable.
+- Want to improve the template? PRs are welcome — README screenshots and mobile fixes are the two areas that help every user the most.
 
 ---
 
